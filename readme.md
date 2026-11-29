@@ -134,11 +134,11 @@ Where people stay in charge: write mandates, issue and revoke agent tokens, appr
 
 ```mermaid
 flowchart LR
-    A["🤖 Buyer's agents<br/><sub>untrusted, one token each</sub>"]
+    A["Buyer's agents<br/><sub>untrusted, one token each</sub>"]
     M["MCP server<br/><sub>thin, stateless adapter</sub>"]
     B["Backend<br/><sub>catalog · policy · quotes<br/>orders · audit · Postgres</sub>"]
     V["Valio Aimo API<br/><sub>price · availability</sub>"]
-    C["🧑‍💼 Console<br/><sub>agents · mandates · tokens<br/>approvals · audit trail</sub>"]
+    C["Console<br/><sub>agents · mandates · tokens<br/>approvals · audit trail</sub>"]
 
     A -- MCP --> M -- REST --> B
     A -- REST --> B
